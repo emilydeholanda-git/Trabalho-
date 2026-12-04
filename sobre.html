@@ -1,51 +1,49 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">                    
-    <title>minha página</title>
-    <link rel="stylesheet" href="style.css">
- </head>
- <body> 
-  <header>
-    <div class="logo">meu site</div>
- <nav>
-  <button class="time-button" onclick="mostrarconteudo('0-5')">0 a 5 anos</button>
-  <button class="time-button" onclick="mostrarconteudo('6-14')">6 a 14 anos</button>
-  <button class="time-button" onclick="mostrarconteudo('15-16')">15 a 16 anos</button>
- </nav>
-</header>
- <main class="timeline-container">
-<section class="content-display">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Mim | Meu Portfólio</title>
+  <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased flex flex-col min-h-screen">
 
-<div id="anos-0-5" class="info-box active">
-<h2>o começo</h2>
-<img src="img/baixados (2).jpg" alt="nascimento" width="150">
-<p> onde tudo começa,se renova de magia e conhecimento do mundo ao deu redor,mas também onde começa a fase mais díficil da minha vida. eu era uma menina curiosa e alegre.</p>
-</div>
-<div id="anos-6-14" class="info-box">
-<h2>fase de curiosidade e descobrimento</h2>
-<img src="img/1157.jpg" alt="eu com 12" width="150">
-<p> onde eu queria descobrir coisas sobre como funciona as coisas,desmontei um controle para saber sua estrutura,a placa de circuito era simples ,mas também facinante.EU quando ouvia dizer em cursos da área de TI sempre ficava curiosa esse foi o marco inicial . </p>
-</div>
-<div id="anos-15-'16" class="info-box">
-<h2></h2>
-<img src="img/13770.jpg" alt="eu com 15" width="150" >
-<p>atualmente estou na escola EEEP. Jeová Costa Lima,curso profissionalizante de informática. Eu talvz não siga essa área,pois gosto muito da área da gastronomia.</p>
-</section>
+  <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-10">
+    <nav class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold text-indigo-400">Emily.dev</a>
+      <ul class="flex space-x-6 text-sm font-medium">
+        <li><a href="index.html" class="hover:text-indigo-400 transition">Início</a></li>
+        <li><a href="sobre.html" class="text-indigo-400">Sobre Mim</a></li>
+        <li><a href="contato.html" class="hover:text-indigo-400 transition">Contato</a></li>
+      </ul>
+    </nav>
+  </header> 
+
+  <main class="flex-grow max-w-4xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-3 gap-10 items-center mb-16">
+      <div class="w-48 h-48 mx-auto bg-slate-800 border-2 border-indigo-500 rounded-full flex items-center justify-center text-slate-400">
+       <img src="img/baixados (1).jpg" alt="gosto de cozinhar" width="150">
+      </div>
+
+  <main class="flex-grow max-w-4xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-3 gap-10 items-center mb-16">
+      <div class="w-48 h-48 mx-auto bg-slate-800 border-2 border-indigo-500 rounded-full flex items-center justify-center text-slate-400">
+       <img src="img/Aquarela paleta de tinta.jpg" alt="gosto de pintar" width="150">
+      </div>
+  <main class="flex-grow max-w-4xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-3 gap-10 items-center mb-16">
+      <div class="w-48 h-48 mx-auto bg-slate-800 border-2 border-indigo-500 rounded-full flex items-center justify-center text-slate-400">
+       <img src="img/baixados.jpg" alt="gosto de ler livros de suspense" width="150">
+      </div>
+      <div class="md:col-span-2">
+        <h1 class="text-3xl font-bold mb-4"></h1>
+        <p class="text-slate-300 leading-relaxed mb-4">
+    </div>
   </main>
-     <header>
-       <h1>meu site</h1>
-     <nav> 
-       <ul>
-         <li><a href="index.html">inicio</a></li>
-         <li><a href="sobre.html">sobre</a></li>
-         <li><a href="contato.html">contato</a></li>
-       </ul>
-     </nav>  
-     </header>   
-   <footer>
-    <p>&copy; 2026 Meu Site.Todos os direitos reservados. </p>
-   </footer>     
-    </body>
-    </html>
+
+  <footer class="border-t border-slate-800 py-6 text-center text-slate-500 text-sm">
+    © 2026 Seu Nome. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>

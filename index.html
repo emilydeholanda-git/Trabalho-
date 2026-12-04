@@ -1,49 +1,72 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">                    
-    <title>BEM-VINDO essa é minha página inicial</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início |Portfólio da Emily</title>
+  <script src="https://tailwindcss.com"></script>
 </head>
-<body>
-    <header>
-        <h1>Meu Site</h1>
-        <nav> 
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>  
+<body class="bg-slate-900 text-slate-100 font-sans antialiased flex flex-col min-h-screen">
 
-    </header>
-    <div class="card-perfil"></div>
-<h2 class="nome-aluno">Emily Leite de Holanda Queiroz</h2>
-  <p class="status-aluno">estudande de informática 1 , esse é o trabalho de HTML e CSS</p>   
-<div class="prefencias">
-<h3>preferências:</h3>
-<ul>
-   <li>
-    cozinhar
-   <br>
-   <img src="img/baixados (1).jpg" alt="imagem sobre cozinhar" width="150">
-   </li>
-   <li>
-    ler livros de mistério clássico e suspense
-    <br>
-<img src="img/baixados.jpg" alt="imagem sobre literatura" width="150">
-</li>
-   <li>
-    desenhar
-<br>
-<img src="img/aquarela paleta de tinta.jpg" alt="imagem do símbolo do artista" width="150">
-</li>
-   <li>php</li>
-</ul>
-</div>
-    <footer>
-        <p>&copy; 2026 Meu Site. Todos os direitos reservados.</p>
-    </footer>     
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-10">
+    <nav class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold text-indigo-400">Emily.dev</a>
+      <ul class="flex space-x-6 text-sm font-medium">
+        <li><a href="index.html" class="text-indigo-400">Início</a></li>
+        <li><a href="sobre.html" class="hover:text-indigo-400 transition">Sobre Mim</a></li>
+        <li><a href="contato.html" class="hover:text-indigo-400 transition">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-grow max-w-5xl mx-auto px-6 py-16">
+ 
+    <section class="text-center max-w-2xl mx-auto mb-20">
+      <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
+        Olá, eu sou <span class="text-indigo-400">Emily</span>
+      </h1>
+      <p class="text-slate-400 text-lg mb-8">
+      Sou estudande de informática 1
+      </p>
+      <div class="flex justify-center gap-4">
+        <a href="contato.html" class="bg-indigo-600 hover:bg-indigo-500 text-white px-6 py-3 rounded-lg font-medium transition">
+          Fale Comigo por esses meios
+        </a>
+        <a href="sobre.html" class="border border-slate-700 hover:border-slate-500 px-6 py-3 rounded-lg font-medium transition">
+          Mais Sobre Mim
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold mb-8 border-l-4 border-indigo-500 pl-3">Projetos Recentes</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-800/50 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 transition">
+          <div class="h-40 bg-slate-700 rounded-lg mb-4 flex items-center justify-center text-slate-400"><img src="img/baixados (2).jpg"></div>
+          <h3 class="text-xl font-semibold mb-2">quando tudo começou</h3>
+          <p class="text-slate-400 text-sm mb-4">O início de uma jornada.</p>
+          <span class="text-xs bg-indigo-500/10 text-indigo-400 px-2.5 py-1 rounded">Tailwind</span>
+        </div>
+
+        <div class="bg-slate-800/50 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 transition">
+          <div class="h-40 bg-slate-700 rounded-lg mb-4 flex items-center justify-center text-slate-400"><img src="img/1157.jpg"></div>
+          <h3 class="text-xl font-semibold mb-2">fase de curiosidade e descobrimento</h3>
+          <p class="text-slate-400 text-sm mb-4">onde eu queria descobrir coisas sobre como funciona as coisas,desmontei um controle para saber sua estrutura,a placa de circuito era simples ,mas também facinante.EU quando ouvia dizer em cursos da área de TI sempre ficava curiosa esse foi o marco inicial.</p>
+          <span class="text-xs bg-indigo-500/10 text-indigo-400 px-2.5 py-1 rounded">HTML/CSS</span>
+          
+        </div>
+        <div class="bg-slate-800/50 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 transition">
+          <div class="h-40 bg-slate-700 rounded-lg mb-4 flex items-center justify-center text-slate-400"><img src="img/13770.jpg</div>
+          <h3 class="text-xl font-semibold mb-2">um novo começo</h3>
+          <p class="text-slate-400 text-sm mb-4">atualmente estou na escola EEEP. Jeová Costa Lima,curso profissionalizante de informática. Eu talvz não siga essa área,pois gosto muito da área da gastronomia.</p>
+          <span class="text-xs bg-indigo-500/10 text-indigo-400 px-2.5 py-1 rounded">Tailwind</span>
+        
+        </div>
+    </div>
+    </section>
+  </main>
+  <footer class="border-t border-slate-800 py-6 text-center text-slate-500 text-sm">
+    © 2026 Seu Nome. Todos os direitos reservados.
+  </footer>
 </body>
 </html>
