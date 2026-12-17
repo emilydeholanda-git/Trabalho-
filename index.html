@@ -3,70 +3,124 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Início |Portfólio da Emily</title>
-  <script src="https://tailwindcss.com"></script>
+  <title>Início | Portfólio da Emily</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="bg-slate-900 text-slate-100 font-sans antialiased flex flex-col min-h-screen">
+<body class="bg-slate-900 text-slate-100 font-sans antialiased flex flex-col min-h-screen selection:bg-indigo-500 selection:text-white">
 
-    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-10">
-    <nav class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-      <a href="index.html" class="text-xl font-bold text-indigo-400">Emily.dev</a>
-      <ul class="flex space-x-6 text-sm font-medium">
-        <li><a href="index.html" class="text-indigo-400">Início</a></li>
-        <li><a href="sobre.html" class="hover:text-indigo-400 transition">Sobre Mim</a></li>
-        <li><a href="contato.html" class="hover:text-indigo-400 transition">Contato</a></li>
-      </ul>
-    </nav>
+  <header class="border-b border-slate-800 bg-slate-900/90 backdrop-blur-md sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold tracking-tight text-white">
+        Emily<span class="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">.dev</span>
+      </a>
+      <nav class="flex items-center space-x-6 text-sm font-medium text-slate-300">
+        <a href="index.html" class="text-indigo-400 font-semibold">Início</a>
+        <a href="sobre.html" class="hover:text-indigo-400 transition-colors duration-200">Sobre Mim</a>
+        <a href="contato.html" class="hover:text-indigo-400 transition-colors duration-200">Contato</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="flex-grow max-w-5xl mx-auto px-6 py-16">
- 
-    <section class="text-center max-w-2xl mx-auto mb-20">
-      <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
-        Olá, eu sou <span class="text-indigo-400">Emily</span>
-      </h1>
-      <p class="text-slate-400 text-lg mb-8">
-      Sou estudande de informática 1
-      </p>
-      <div class="flex justify-center gap-4">
-        <a href="contato.html" class="bg-indigo-600 hover:bg-indigo-500 text-white px-6 py-3 rounded-lg font-medium transition">
-          Fale Comigo por esses meios
+  <main class="flex-grow max-w-5xl mx-auto px-6 py-12 flex flex-col gap-14">
+
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      
+      <div class="flex flex-col items-start space-y-4">
+        <span class="px-3 py-1 text-xs font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 rounded-full">
+          Meu site
+        </span>
+        <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">
+          Olá, eu sou a <span class="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">Emily</span>
+        </h1>
+        <p class="text-slate-400 text-base md:text-lg leading-relaxed">
+          Estudante de Informática apaixonada por tecnologia, desenvolvimento web e criatividade.
+        </p>
+        <div class="pt-2 flex flex-wrap gap-3">
+          <a href="sobre.html" class="bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium px-5 py-2.5 rounded-lg shadow-md shadow-indigo-500/20 transition-all duration-200">
+            Minha história
+          </a>
+          <a href="contato.html" class="border border-slate-700 hover:border-indigo-400 text-slate-300 hover:text-white text-sm font-medium px-5 py-2.5 rounded-lg transition-all duration-200">
+            Entrar em contato
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-slate-800/60 border border-slate-700/80 rounded-2xl p-6 md:p-8 shadow-xl flex flex-col justify-between space-y-4">
+        <div class="space-y-3">
+          <h2 class="text-2xl font-bold text-white border-l-4 border-indigo-500 pl-3">
+            Sobre Mim
+          </h2>
+          <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+            Gosto de transformar ideias em páginas e sistemas funcionais. Quando não estou programando, aproveito meu tempo livre pintando com aquarela, testando receitas na cozinha e lendo livros de mistério e suspense.
+          </p>
+        </div>
+        <a href="sobre.html" class="inline-flex items-center text-sm font-semibold text-indigo-400 hover:text-indigo-300 transition-colors">
+          Ver linha do tempo completa
         </a>
-        <a href="sobre.html" class="border border-slate-700 hover:border-slate-500 px-6 py-3 rounded-lg font-medium transition">
-          Mais Sobre Mim
-        </a>
+      </div>
+
+    </section>
+
+    <section class="flex flex-col space-y-6">
+      <div class="flex flex-col space-y-1">
+        <h2 class="text-2xl font-bold text-white">Meus Hobbies</h2>
+        <p class="text-slate-400 text-sm">Atividades que fazem parte da minha rotina criativa.</p>
+      </div>
+
+      <div class="flex flex-row gap-4 md:gap-6 w-full">
+        
+        <div class="w-1/3 group overflow-hidden rounded-xl border border-slate-800 bg-slate-800/80 shadow-md hover:border-indigo-500/50 transition-all duration-300">
+          <div class="overflow-hidden aspect-square md:aspect-video">
+            <img 
+              src="img/Aquarela paleta de tinta.jpg" 
+              alt="Aquarela" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            >
+          </div>
+          <div class="p-3 md:p-4 text-center">
+            <h3 class="font-semibold text-xs sm:text-sm md:text-base text-slate-100">Aquarela</h3>
+          </div>
+        </div>
+
+      
+        <div class="w-1/3 group overflow-hidden rounded-xl border border-slate-800 bg-slate-800/80 shadow-md hover:border-indigo-500/50 transition-all duration-300">
+          <div class="overflow-hidden aspect-square md:aspect-video">
+            <img 
+              src="img/baixados (1).jpg" 
+              alt="Cozinhar" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            >
+          </div>
+          <div class="p-3 md:p-4 text-center">
+            <h3 class="font-semibold text-xs sm:text-sm md:text-base text-slate-100">Cozinhar</h3>
+          </div>
+        </div>
+
+        <div class="w-1/3 group overflow-hidden rounded-xl border border-slate-800 bg-slate-800/80 shadow-md hover:border-indigo-500/50 transition-all duration-300">
+          <div class="overflow-hidden aspect-square md:aspect-video">
+            <img 
+              src="img/baixados.jpg" 
+              alt="Ler" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            >
+          </div>
+          <div class="p-3 md:p-4 text-center">
+            <h3 class="font-semibold text-xs sm:text-sm md:text-base text-slate-100">Ler</h3>
+          </div>
+        </div>
+
       </div>
     </section>
 
-    <section>
-      <h2 class="text-2xl font-bold mb-8 border-l-4 border-indigo-500 pl-3">Projetos Recentes</h2>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-slate-800/50 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 transition">
-          <div class="h-40 bg-slate-700 rounded-lg mb-4 flex items-center justify-center text-slate-400"><img src="img/baixados (2).jpg"></div>
-          <h3 class="text-xl font-semibold mb-2">quando tudo começou</h3>
-          <p class="text-slate-400 text-sm mb-4">O início de uma jornada.</p>
-          <span class="text-xs bg-indigo-500/10 text-indigo-400 px-2.5 py-1 rounded">Tailwind</span>
-        </div>
-
-        <div class="bg-slate-50/50 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 transition">
-          <div class="h-40 bg-slate-700 rounded-lg mb-4 flex items-center justify-center text-slate-400"><img src="img/1157.jpg"></div>
-          <h3 class="text-xl font-semibold mb-2">fase de curiosidade e descobrimento</h3>
-          <p class="text-slate-400 text-sm mb-4">onde eu queria descobrir coisas sobre como funciona as coisas,desmontei um controle para saber sua estrutura,a placa de circuito era simples ,mas também facinante.EU quando ouvia dizer em cursos da área de TI sempre ficava curiosa esse foi o marco inicial.</p>
-          <span class="text-xs bg-indigo-500/10 text-indigo-400 px-2.5 py-1 rounded">HTML/CSS</span>
-          
-        </div>
-        <div class="bg-slate-800/50 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 transition">
-          <div class="h-40 bg-slate-700 rounded-lg mb-4 flex items-center justify-center text-slate-400"><img src="img/13770.jpg</div>
-          <h3 class="text-xl font-semibold mb-2">um novo começo</h3>
-          <p class="text-slate-400 text-sm mb-4">atualmente estou na escola EEEP. Jeová Costa Lima,curso profissionalizante de informática. Eu talvz não siga essa área,pois gosto muito da área da gastronomia.</p>
-          <span class="text-xs bg-indigo-500/10 text-indigo-400 px-2.5 py-1 rounded">Tailwind</span>
-        
-        </div>
-    </div>
-    </section>
   </main>
-  <footer class="border-t border-slate-800 py-6 text-center text-slate-500 text-sm">
-    © 2026 Seu Nome. Todos os direitos reservados.
+ 
+  <footer class="w-full mt-auto border-t border-slate-800 bg-slate-900/80 px-[5vw] py-6 flex flex-wrap items-center justify-between gap-4 text-[clamp(0.75rem,1.5vw,0.875rem)] text-slate-400">
+    <p>© 2026 Emily.dev — Todos os direitos reservados.</p>
+    <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
+      <a href="index.html" class="hover:text-indigo-400 transition">Início</a>
+      <a href="sobre.html" class="hover:text-indigo-400 transition">Sobre Mim</a>
+      <a href="contato.html" class="hover:text-indigo-400 transition">Contato</a>
+    </div>
   </footer>
 </body>
 </html>
